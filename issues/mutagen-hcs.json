@@ -65,11 +65,16 @@
     {
       "text": "MERGED TO MAIN (2026-06-24) — direct fast-forward + push per user direction (no version bump / no PR / no hex publish).\\norigin/main: b31354f → 901e928 (clean ff; epic was a superset of main via the 0926844 integration).\\n\\nAll 10 children closed: .1 package files, .2 mix test --cover, .3 README versions, .4 baseline_red guard, .5 GitHub CI, .6 README JSON+CHANGELOG, .7 drop-telemetry/dep-free-archive, .8 --stream crash fix, .9 ast spec.check staleness, .10 deflake ast atom-count.\\nFinal main gates: compile --warnings-as-errors clean, mix test --seed 0 643/0, telemetry confirmed absent from runtime deps.\\n\\nREMAINING (NOT staleness, NOT CI-gated, pre-existing — surfaced while fixing spec staleness):\\n- ~44 `overlap/duplicate_covers` spec-binding overlaps across subjects (mutagen.ast/cli/coverage/json_schema/...). Pre-existing on main from the SpecLedEx corpus (mutagen-835); `mix spec.check` exits nonzero on these. NOT addressed (out of \"staleness\" scope). Candidate follow-up if a fully-green spec.check is desired.\\n- The 5 `branch_guard_missing_subject_update` findings were branch-relative and resolved on merge (branch == main now).\\n\\nEpic left OPEN pending user decision (close as delivered-to-main, vs keep to track an actual hex publish).",
       "timestamp": "2026-11-26T14:38:03Z"
+    },
+    {
+      "text": "All 10 children are closed and their work is on main. v0.2.0 was released on 2026-11-20 (19fe370, tag v0.2.0) and published to Hex.",
+      "author": "leftovers sweep",
+      "timestamp": "2026-12-23T13:48:22Z"
     }
   ],
   "priority": 2,
   "status": "in_progress",
   "title": "[EPIC] hex.pm publish — hygiene \u0026 correctness gaps",
   "type": "epic",
-  "updated_at": "2026-11-26T14:38:03Z"
+  "updated_at": "2026-12-23T13:48:22Z"
 }
