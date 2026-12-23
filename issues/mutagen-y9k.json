@@ -2,6 +2,8 @@
   "assignee": "",
   "blocked_by": [],
   "blocks": [],
+  "closed_at": "2026-12-23T13:48:21Z",
+  "close_reason": "Done. 8407cc0 (2026-11-20) regenerated the golden file, and the slow end-to-end CI job passes on main at f3870f8.",
   "created": "2026-06-24T20:47:28Z",
   "description": "",
   "id": "mutagen-y9k",
@@ -22,8 +24,8 @@
     }
   ],
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "title": "Stale golden: end_to_end_scenario_5_baseline_red.json (details message + warnings drift)",
   "type": "bug",
-  "updated_at": "2026-12-23T13:48:19Z"
+  "updated_at": "2026-12-23T13:48:21Z"
 }
