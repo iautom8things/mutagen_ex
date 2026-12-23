@@ -7,9 +7,16 @@
   "id": "mutagen-wrd.25.9",
   "labels": [],
   "parent": "mutagen-wrd.25",
+  "comments": [
+    {
+      "text": "1382e23 (mutagen-hcs.10) removed the global atom_count assertion from ast_test.exs.",
+      "author": "leftovers sweep",
+      "timestamp": "2026-12-23T13:48:12Z"
+    }
+  ],
   "priority": 2,
   "status": "open",
   "title": "fix flaky atom-count test (ast_test.exs r8 invariant order-dependence)",
   "type": "bug",
-  "updated_at": "2026-05-16T10:02:08Z"
+  "updated_at": "2026-12-23T13:48:12Z"
 }
