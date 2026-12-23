@@ -33,11 +33,16 @@
     {
       "text": "WORKTREE RENAME (2026-06-23): branch epic/y8o -\u003e mutagen-y8o/hex-pm-publish-hard; worktree dir ../mutagen_ex-y8o -\u003e ../mutagen_ex-hex-pm-publish-hard. Now matches the mutagen-{id}/{slug} branch + slug-only-dir convention used by stages.",
       "timestamp": "2026-11-26T14:37:53Z"
+    },
+    {
+      "text": "License, metadata and docs are on main (19fe370) and mutagen_ex 0.2.0 was published to Hex on 2026-11-20.",
+      "author": "leftovers sweep",
+      "timestamp": "2026-12-23T13:48:31Z"
     }
   ],
   "priority": 1,
   "status": "in_progress",
   "title": "[EPIC] hex.pm publish — hard blockers",
   "type": "epic",
-  "updated_at": "2026-11-26T14:37:53Z"
+  "updated_at": "2026-12-23T13:48:31Z"
 }
