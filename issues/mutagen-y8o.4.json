@@ -30,11 +30,16 @@
     {
       "text": "UPDATE: GitHub username corrected to `iautom8things` (was autom8things) in mix.exs links + CHANGELOG footer (commit 37ee6b4 on epic/y8o). The repo https://github.com/iautom8things/mutagen_ex exists (public). Per user: hex publish is on hold until other work lands — deferring this capstone 2 days. When resumed: tag v0.1.0 on the shipped main, hex auth, real publish. (files: whitelist still deferred to hygiene epic mutagen-hcs.)",
       "timestamp": "2026-11-26T14:37:38Z"
+    },
+    {
+      "text": "v0.2.0 is tagged, the GitHub repo is public and mutagen_ex 0.2.0 was published to Hex on 2026-11-20, so the dry run is settled.",
+      "author": "leftovers sweep",
+      "timestamp": "2026-12-23T13:48:26Z"
     }
   ],
   "priority": 1,
   "status": "deferred",
   "title": "Capstone: mix hex.publish --dry-run green + confirm GitHub repo/tag",
   "type": "task",
-  "updated_at": "2026-11-26T14:37:38Z"
+  "updated_at": "2026-12-23T13:48:26Z"
 }
