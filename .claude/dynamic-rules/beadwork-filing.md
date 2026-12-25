@@ -1,21 +1,17 @@
 ---
-# agent-rules: generated v0.29.5 sha256=f32c59c09129915cea6bb3e8e181643871ce15c39a21ec1a1f984e5fdcfdab2e
 description: Before a bw create, search for a duplicate and pick one of three outcomes; only /jira-sync writes Jira.
-# The first `bw create` in each agent context is denied once with this rule;
-# the unchanged retry passes. `bw list` is spared so the duplicate search the
-# rule teaches is never refused, and `--help` / `-h` so reading usage does not
-# spend the deny. `bw-plan` is a different argv[0], so the plan board is never
-# gated.
-deny_gate_command:
+# The first `bw create` in each agent context gets this rule as advice and
+# still runs. `bw list`, `--help` and `-h` don't use up that one delivery.
+# `bw-plan` is a different argv[0], so it never matches.
+gate_command:
   - bw
-deny_gate_args_all:
+gate_args_all:
   - create
-deny_gate_args_none:
+gate_args_none:
   - list
   - --help
   - -h
-deny: once
-should_deny:
+should_match:
   - "bw create 'Fix the sync marker' -t task -d 'Advances: x.y'"
   - "bw -C ~/dev/cs/atlas create 'Atlas follow-up' --silent"
   - "cd /repo && bw create 'Chained create' -t bug"
@@ -55,5 +51,3 @@ goes to bw, but asks of named people, messages, readouts and milestones get no
 ticket. One Jira issue maps to one bw epic or a cluster of them, never a stage
 or a task. Agents never write Jira. File the bw epic, or note it on the one
 that exists. The next /jira-sync links it to an issue or proposes one.
-
-If no ticket matches and the create is still right, re-run it unchanged.
